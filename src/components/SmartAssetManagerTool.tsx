@@ -16,7 +16,7 @@ import {Box, Button, Card, Flex, Grid, Text} from '@sanity/ui'
 import {useToast} from '@sanity/ui/toast'
 import {useEffect, useMemo, useRef, useState} from 'react'
 import {useClient} from 'sanity'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const AppContainer = styled(Card)`
   height: 100vh;

@@ -21,7 +21,7 @@ import {Tooltip} from '@sanity/ui/tooltip'
 import React, {useEffect, useState} from 'react'
 import {type SanityClient} from 'sanity'
 import {useRouter} from 'sanity/router'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const PreviewContainer = styled(Box)`
   width: 100%;

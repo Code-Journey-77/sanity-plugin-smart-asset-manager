@@ -2,7 +2,7 @@ import {CloseIcon} from '@/components/common/Icons'
 import {formatBytes} from '@/utils/formatBytes'
 import {Badge, Box, Button, Card, Flex, Stack, Text} from '@sanity/ui'
 import React from 'react'
-import styled, {css, keyframes} from 'styled-components'
+import {css, keyframes, styled} from 'styled-components'
 
 export type FileUploadStatus = 'pending' | 'uploading' | 'done' | 'error' | 'skipped'
 

@@ -18,7 +18,7 @@ import {
   TextInput,
 } from '@sanity/ui'
 import React, {useMemo, useState} from 'react'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 type UnusedSortOrder = 'date' | 'size_desc' | 'size_asc' | 'name_asc' | 'name_desc'
 

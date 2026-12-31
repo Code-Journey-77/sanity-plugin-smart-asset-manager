@@ -7,7 +7,7 @@ import {Badge, Box, Button, Card, Flex, Heading, Select, Stack, Text, TextInput}
 import React, {useEffect, useMemo, useState} from 'react'
 import type {SanityClient} from 'sanity'
 import * as Sanity from 'sanity'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const TableCard = styled(Card)`
   border: 1px solid var(--card-border-color);
