@@ -3,7 +3,7 @@ import {Box, Flex, Text, Badge, Button, Card, Checkbox} from '@sanity/ui'
 import type {Asset} from '@/types'
 import {formatBytes} from '@/utils/formatBytes'
 import {DocumentsIcon, DownloadIcon, AudioIcon} from '@/components/common/Icons'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const TableCard = styled(Card)`
   border: 1px solid var(--card-border-color);

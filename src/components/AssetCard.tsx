@@ -3,7 +3,7 @@ import type {Asset} from '@/types'
 import {formatBytes} from '@/utils/formatBytes'
 import {Badge, Box, Button, Card, Checkbox, Flex, Stack, Text} from '@sanity/ui'
 import React from 'react'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const StyledCard = styled(Card)`
   overflow: hidden;

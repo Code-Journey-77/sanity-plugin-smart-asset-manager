@@ -1,6 +1,6 @@
 import {Box, Card, Flex, Grid, Stack} from '@sanity/ui'
 import React from 'react'
-import styled, {keyframes} from 'styled-components'
+import {keyframes, styled} from 'styled-components'
 
 const pulse = keyframes`
   0% {

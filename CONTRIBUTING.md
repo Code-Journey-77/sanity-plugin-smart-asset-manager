@@ -38,7 +38,7 @@ Thank you for your interest in contributing! We welcome all contributions, from 
    ```bash
    npm run build
    ```
-   This will generate `dist/` containing ESM and CommonJS builds.
+   This will generate `dist/` containing the ESM build.
 
 ## 📜 Coding Guidelines
 

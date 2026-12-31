@@ -2,7 +2,7 @@ import {GridIcon, ListIcon, ResetIcon, SearchIcon, UploadIcon} from '@/component
 import type {AssetTypeFilter, SizeFilter, SortOrder, ViewMode} from '@/types'
 import {Box, Button, Card, Flex, Select, TextInput} from '@sanity/ui'
 import React from 'react'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const StickyCard = styled(Card)`
   position: sticky;
